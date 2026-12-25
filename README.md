@@ -1,9 +1,6 @@
 <p align="center">
   <a href="https://lucasduys.com">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-intro-static.png">
-      <img src="./assets/profile-intro.gif" alt="Lucas Duys. Founder and AI engineer. Antler ONE, September 2026." width="100%">
-    </picture>
+    <img src="./assets/banner-blue.png" alt="Lucas Duys" width="100%">
   </a>
 </p>
 
